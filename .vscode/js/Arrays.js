@@ -1,0 +1,14 @@
+const numbers = new Array(1,2,3,4,5);
+console.log(numbers);
+const fruits = ['Apple','banana','orange'];
+console.log(fruits);
+console.log(fruits[2]);
+fruits[3] = 'grapes';
+console.log(fruits);
+fruits.push('mango');
+fruits.unshift('kiwi');
+console.log(fruits);
+fruits.pop();
+console.log(fruits);
+console.log(fruits.indexOf('banana'));
+console.log(fruits);

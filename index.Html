@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <div class="brand-title">MiniShop</div>
+          <div class="brand-sub">HTML • CSS • JavaScript</div>
+        </div>
+      </div>
+
+      <button id="openCartBtn" class="cart-btn" aria-label="Open cart">
+        Cart <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+
+    <!-- Controls -->
+    <div class="container controls">
+      <input id="searchInput" type="search" placeholder="Search products (e.g., shoes, bag)..." />
+      <select id="categorySelect">
+        <option value="all">All Categories</option>
+      </select>
+      <select id="sortSelect">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="rating-desc">Rating: High → Low</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <div class="meta">
+      <div id="resultInfo" class="muted"></div>
+      <button id="clearFiltersBtn" class="btn ghost">Clear Filters</button>
+    </div>
+    <section id="productGrid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div id="overlay" class="overlay" aria-hidden="true"></div>
+
+  <aside id="cartDrawer" class="drawer" aria-label="Cart drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button id="closeCartBtn" class="btn icon" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="drawer-foot">
+      <div class="totals">
+        <div class="row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+        <div class="row"><span>Tax (8%)</span><strong id="tax">$0.00</strong></div>
+        <div class="row total"><span>Total</span><strong id="total">$0.00</strong></div>
+      </div>
+
+      <div class="cart-actions">
+        <button id="clearCartBtn" class="btn danger">Clear Cart</button>
+        <button id="checkoutBtn" class="btn primary">Checkout</button>
+      </div>
+
+      <p class="tiny muted">Note: This is a frontend-only demo. Checkout shows an alert.</p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

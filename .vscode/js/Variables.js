@@ -1,0 +1,10 @@
+let age = 30;
+age = 31;
+console.log(age);
+let score;
+score = 10;
+console.log(score);
+const name = "John";
+const weight = 90;
+console.log(weight);
+console.log('My name is ' + name +  ' and I am ' + age);
